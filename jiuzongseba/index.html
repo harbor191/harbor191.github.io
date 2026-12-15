@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久综色_久综色品牌色卡_久综色美学与应用</title>
+<meta name="description" content="久综色是一个专注东方低饱和棕调的色彩品牌，提供久综色色卡体系、配色方案与涂装应用指南，助力空间与器物呈现沉稳温润的久综色美学。">
+<meta name="keywords" content="久综色,久综色色卡,久综色配色,久综色美学,久综色涂装">
+<meta name="author" content="久综色">
+<meta property="og:title" content="久综色_久综色品牌色卡_久综色美学与应用">
+<meta property="og:description" content="久综色品牌官方站，提供久综色色卡体系、配色方案与涂装应用指南。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%235B4232'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' fill='%23F3E7D9' font-family='serif'%3E久%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --jun-dark:#3E2A1F;
+  --jun-main:#6E4B36;
+  --jun-mid:#9C7A5E;
+  --jun-light:#D9C3A9;
+  --jun-paper:#F4EDE4;
+  --jun-accent:#B8894A;
+  --jun-ink:#2A1D15;
+  --jun-gray:#6B615A;
+  --jun-line:rgba(62,42,31,.14);
+  --radius:14px;
+  --shadow:0 10px 30px rgba(62,42,31,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--jun-ink);
+  background:var(--jun-paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.04em}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--jun-accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--jun-light);color:var(--jun-dark)}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,237,228,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--jun-line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--jun-dark)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#7B5540,#3E2A1F);color:#F3E7D9;font-size:1.05rem;
+  box-shadow:0 4px 12px rgba(62,42,31,.28);
+}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{padding:.5rem .85rem;border-radius:9px;color:var(--jun-dark);font-size:.95rem;transition:.25s}
+.nav-links a:hover{background:rgba(156,122,94,.18);color:var(--jun-main)}
+.nav-links a.active{background:var(--jun-main);color:#F7F1E9}
+.nav-cta{padding:.55rem 1.1rem;border-radius:100px;background:var(--jun-dark);color:#F4EDE4!important;font-size:.9rem}
+.nav-cta:hover{background:var(--jun-accent);transform:translateY(-1px)}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--jun-line);background:#fff;border-radius:11px;cursor:pointer;padding:0}
+.burger span{display:block;width:20px;height:2px;background:var(--jun-dark);margin:4px auto;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,5rem) 0;background:linear-gradient(160deg,#F7F1E9 0%,#E7D7C4 58%,#C9A98A 100%)}
+.hero::after{content:"";position:absolute;right:-8vw;top:-6vw;width:44vw;height:44vw;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(184,137,74,.34),rgba(62,42,31,.06));pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.22em;color:var(--jun-main);text-transform:uppercase;margin-bottom:1rem}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--jun-accent)}
+.hero h1 span{color:var(--jun-main)}
+.hero p.lead{font-size:clamp(1rem,1.3vw,1.12rem);color:#4A372A;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.5rem;border-radius:100px;border:1px solid transparent;font-size:.95rem;font-weight:600;cursor:pointer;transition:.28s;font-family:inherit}
+.btn-primary{background:var(--jun-dark);color:#F6EFE5;box-shadow:0 8px 20px rgba(62,42,31,.22)}
+.btn-primary:hover{background:var(--jun-accent);transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.7);border-color:var(--jun-line);color:var(--jun-dark)}
+.btn-ghost:hover{background:#fff;border-color:var(--jun-mid)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid rgba(255,255,255,.6)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .8s}
+.hero-figure:hover img{transform:scale(1.05)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:32rem}
+.stat{background:rgba(255,255,255,.66);border:1px solid var(--jun-line);border-radius:var(--radius);padding:.85rem 1rem}
+.stat b{display:block;font-size:1.4rem;color:var(--jun-dark)}
+.stat span{font-size:.82rem;color:var(--jun-gray)}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2.2rem}
+.sec-head .tag{font-size:.8rem;letter-spacing:.2em;color:var(--jun-accent);font-weight:700}
+.sec-head p{color:var(--jun-gray);margin-bottom:0}
+.alt{background:#EFE5D8}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{background:#fff;border:1px solid var(--jun-line);border-radius:var(--radius);overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(156,122,94,.5)}
+.card figure{margin:0;overflow:hidden;background:var(--jun-light)}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .7s}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.25rem 1.35rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-bottom:.4rem}
+.card-body p{color:var(--jun-gray);font-size:.93rem}
+.chip{display:inline-block;font-size:.75rem;padding:.18rem .7rem;border-radius:100px;background:rgba(184,137,74,.16);color:#7A5622;margin-bottom:.6rem}
+
+/* palette */
+.palette{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1.1rem}
+.swatch{border-radius:var(--radius);overflow:hidden;border:1px solid var(--jun-line);background:#fff;transition:.3s;cursor:pointer;position:relative}
+.swatch:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.swatch .color{height:96px}
+.swatch .meta{padding:.7rem .9rem}
+.swatch .meta strong{display:block;font-size:.98rem;color:var(--jun-dark)}
+.swatch .meta small{color:var(--jun-gray);font-family:ui-monospace,Menlo,monospace;font-size:.8rem}
+.swatch .copy-hint{position:absolute;top:8px;right:8px;background:rgba(255,255,255,.88);color:var(--jun-dark);font-size:.72rem;padding:.15rem .55rem;border-radius:100px;opacity:0;transition:.3s}
+.swatch:hover .copy-hint{opacity:1}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.tag-btn{border:1px solid var(--jun-line);background:#fff;color:var(--jun-dark);padding:.45rem 1rem;border-radius:100px;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.25s}
+.tag-btn:hover{border-color:var(--jun-mid);background:#FBF7F1}
+.tag-btn[aria-pressed="true"]{background:var(--jun-dark);color:#F5EEE5;border-color:var(--jun-dark)}
+.search-box{margin-left:auto;position:relative}
+.search-box input{
+  width:clamp(170px,26vw,260px);padding:.55rem .9rem .55rem 2.2rem;border-radius:100px;
+  border:1px solid var(--jun-line);background:#fff;font-family:inherit;font-size:.9rem;color:var(--jun-ink);
+}
+.search-box input:focus{border-color:var(--jun-mid);outline:none;box-shadow:0 0 0 3px rgba(156,122,94,.18)}
+.search-box::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-52%);color:var(--jun-gray);font-size:1rem}
+.empty-note{display:none;padding:1.2rem;border:1px dashed var(--jun-line);border-radius:var(--radius);color:var(--jun-gray);text-align:center}
+
+/* article / story */
+.story-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start}
+.story-main p{color:#4A3930}
+.story-side{display:grid;gap:1rem}
+.mini{display:flex;gap:.9rem;background:#fff;border:1px solid var(--jun-line);border-radius:var(--radius);padding:.75rem;transition:.3s}
+.mini:hover{border-color:var(--jun-mid);transform:translateX(4px)}
+.mini img{width:92px;height:74px;object-fit:cover;border-radius:9px;flex-shrink:0}
+.mini h4{margin:0 0 .2rem;font-size:.95rem}
+.mini p{margin:0;font-size:.82rem;color:var(--jun-gray)}
+
+/* interaction row */
+.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.act{display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--jun-line);background:#fff;padding:.5rem 1rem;border-radius:100px;cursor:pointer;font-family:inherit;font-size:.88rem;color:var(--jun-dark);transition:.25s}
+.act:hover{border-color:var(--jun-mid);background:#FBF7F1}
+.act[data-on="true"]{background:var(--jun-main);color:#F6EFE5;border-color:var(--jun-main)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--jun-line);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--jun-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit}
+.faq-q:hover{background:#FBF6F0}
+.faq-q .ico{transition:.3s;color:var(--jun-accent);font-size:1.2rem;line-height:1}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{color:var(--jun-gray);font-size:.93rem;margin:0}
+
+/* form */
+.subscribe{background:linear-gradient(140deg,#3E2A1F,#6E4B36);color:#F2E7DA;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.subscribe h2{color:#FBF5EC}
+.subscribe p{color:#E0CDB9;margin-bottom:0}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{flex:1;min-width:180px;padding:.78rem 1rem;border-radius:100px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#F7F0E7;font-family:inherit;font-size:.92rem}
+.form-row input::placeholder{color:rgba(240,228,214,.62)}
+.form-row input:focus{outline:none;border-color:var(--jun-accent);background:rgba(255,255,255,.16)}
+.msg{font-size:.85rem;margin-top:.7rem;color:#E7C79A;min-height:1.2em}
+
+/* footer */
+footer.site{background:#2F2119;color:#C9B7A3;padding:3rem 0 1.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#F1E5D6;font-size:1rem;margin-bottom:.9rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem}
+footer.site a:hover{color:var(--jun-light)}
+.foot-logo{display:flex;align-items:center;gap:.6rem;font-weight:800;color:#F1E5D6;font-size:1.15rem;margin-bottom:.8rem}
+.foot-logo .mark{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(140deg,#9C7A5E,#5B4232);color:#F3E7D9}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#A3907F}
+
+/* toast + modal */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--jun-dark);color:#F5EEE5;padding:.7rem 1.3rem;border-radius:100px;font-size:.88rem;opacity:0;pointer-events:none;transition:.35s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.24)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(42,29,21,.55);display:none;place-items:center;z-index:180;padding:1.2rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--jun-gray);font-size:.93rem}
+.modal .close{float:right;border:none;background:#F4EDE4;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1rem;color:var(--jun-dark)}
+.back-top{position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;border:1px solid var(--jun-line);background:#fff;color:var(--jun-dark);cursor:pointer;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:120}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--jun-dark);color:#F4EDE4}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .story-grid{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#FBF6F0;border-bottom:1px solid var(--jun-line);padding:.6rem 4vw 1rem;
+    gap:.25rem;display:none;box-shadow:0 14px 24px rgba(62,42,31,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;display:block}
+  .nav-cta{text-align:center;margin-top:.4rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .stat{padding:.65rem .7rem}
+  .stat b{font-size:1.15rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .subscribe{padding:1.5rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"久综色",
+  "alternateName":"久综色色彩工作室",
+  "description":"久综色是一个专注东方低饱和棕调的色彩品牌，提供久综色色卡体系、配色方案与涂装应用指南。",
+  "url":"https://www.jiuzongse.example/",
+  "foundingDate":"2016",
+  "areaServed":"中国",
+  "knowsAbout":["久综色色卡","久综色配色","久综色涂装","久综色美学"],
+  "slogan":"让时间沉淀的颜色，留在日常里"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"久综色",
+  "url":"https://www.jiuzongse.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jiuzongse.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <nav class="wrap navbar" aria-label="主导航">
+    <a class="logo" href="#top" aria-label="久综色 首页">
+      <span class="mark" aria-hidden="true">久</span>
+      <span>久综色</span>
+    </a>
+
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navlinks">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navlinks">
+      <li><a href="#colors" class="active">色卡体系</a></li>
+      <li><a href="#story">品牌故事</a></li>
+      <li><a href="#apply">涂装应用</a></li>
+      <li><a href="#news">色彩洞察</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact" class="nav-cta">预约配色顾问</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">久综色 · 东方棕色系</span>
+        <h1 id="hero-title">久综色，把木、土与火的时间感<span>留在生活表面</span></h1>
+        <p class="lead">久综色是一套围绕低饱和棕调建立起来的色彩语言。从胡桃、栗壳、赭石到烟熏木脂，我们把自然氧化后的温润层次整理成可复用的色卡，让墙面、器物与织物在四季光线下都保有沉稳的呼吸感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#colors">查看久综色色卡</a>
+          <a class="btn btn-ghost" href="#apply">了解涂装方案</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div class="stat" role="listitem"><b>132</b><span>枚标准色样</span></div>
+          <div class="stat" role="listitem"><b>9年</b><span>色彩研究沉淀</span></div>
+          <div class="stat" role="listitem"><b>4,600+</b><span>空间落地案例</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=900&q=80" alt="以久综色为主调的木质墙面与浅色器物，呈现温润的棕色层次" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 色卡体系 -->
+  <section id="colors" aria-labelledby="colors-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">PALETTE SYSTEM</span>
+        <h2 id="colors-title">久综色色卡体系：七个冷暖阶梯</h2>
+        <p>久综色按照明度与冷暖把棕色系拆成七阶，从接近纸面的浅杏棕一路走到接近墨色的深栗棕。每一枚色样都经过同一光源与同一显色标准校验，方便在不同材质上复现。点击色块可复制色号，便于交给施工方沟通。</p>
+      </div>
+
+      <div class="palette" id="palette">
+        <div class="swatch" tabindex="0" role="button" data-hex="#E8D6BF" data-name="久综色·浅杏霜">
+          <div class="color" style="background:#E8D6BF"></div>
+          <span class="copy-hint">复制色号</span>
+          <div class="meta"><strong>浅杏霜</strong><small>#E8D6BF · JZS-01</small></div>
+        </div>
+        <div class="swatch" tabindex="0" role="button" data-hex="#D9C3A9" data-name="久综色·素陶米">
+          <div class="color" style="background:#D9C3A9"></div>
+          <span class="copy-hint">复制色号</span>
+          <div class="meta"><strong>素陶米</strong><small>#D9C3A9 · JZS-02</small></div>
+        </div>
+        <div class="swatch" tabindex="0" role="button" data-hex="#B8894A" data-name="久综色·赭金砂">
+          <div class="color" style="background:#B8894A"></div>
+          <span class="copy-hint">复制色号</span>
+          <div class="meta"><strong>赭金砂</strong><small>#B8894A · JZS-03</small></div>
+        </div>
+        <div class="swatch" tabindex="0" role="button" data-hex="#9C7A5E" data-name="久综色·烟熏木脂">
+          <div class="color" style="background:#9C7A5E"></div>
+          <span class="copy-hint">复制色号</span>
+          <div class="meta"><strong>烟熏木脂</strong><small>#9C7A5E · JZS-04</small></div>
+        </div>
+        <div class="swatch" tabindex="0" role="button" data-hex="#6E4B36" data-name="久综色·胡桃沉">
+          <div class="color" style="background:#6E4B36"></div>
+          <span class="copy-hint">复制色号</span>
+          <div class="meta"><strong>胡桃沉</strong><small>#6E4B36 · JZS-05</small></div>
+        </div>
+        <div class="swatch" tabindex="0" role="button" data-hex="#4E3323" data-name="久综色·栗壳焙">
+          <div class="color" style="background:#4E3323"></div>
+          <span class="copy-hint">复制色号</span>
+          <div class="meta"><strong>栗壳焙</strong><small>#4E3323 · JZS-06</small></div>
+        </div>
+        <div class="swatch" tabindex="0" role="button" data-hex="#2F2119" data-name="久综色·墨栗夜">
+          <div class="color" style="background:#2F2119"></div>
+          <span class="copy-hint">复制色号</span>
+          <div class="meta"><strong>墨栗夜</strong><small>#2F2119 · JZS-07</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 涂装应用 + 筛选 -->
+  <section id="apply" class="alt" aria-labelledby="apply-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">APPLICATION</span>
+        <h2 id="apply-title">久综色涂装应用：找一套适合你的方案</h2>
+        <p>不同承载力与使用场景，需要不同的久综色配方。下面按空间类型整理了常用组合，你可以用标签筛选，也可以直接搜索关键词，例如“小户型”“哑光”“卫生间”。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="方案筛选">
+        <button class="tag-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-filter="空间" aria-pressed="false">空间</button>
+        <button class="tag-btn" data-filter="器物" aria-pressed="false">器物</button>
+        <button class="tag-btn" data-filter="外墙" aria-pressed="false">外墙</button>
+        <button class="tag-btn" data-filter="织物" aria-pressed="false">织物</button>
+        <div class="search-box">
+          <label class="sr-only" for="siteSearch" style="position:absolute;left:-9999px">搜索久综色方案</label>
+          <input id="siteSearch" type="search" placeholder="搜索方案…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-3" id="applyGrid">
+        <article class="card" data-cat="空间" data-title="客厅主墙 久综色胡桃沉 哑光乳胶漆">
+          <figure><img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=80" alt="客厅主墙使用久综色胡桃沉哑光乳胶漆后的空间效果" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="chip">空间 · 哑光</span>
+            <h3>客厅主墙 · 胡桃沉</h3>
+            <p>选四阶烟熏木脂打底、五阶胡桃沉落笔，北向客厅不显灰，南向客厅不发红。哑光度控制在 8 度以内，灯光下墙面几乎无反光，久综色的层次更耐看。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="空间" data-title="小户型 久综色浅杏霜 全屋提亮方案">
+          <figure><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="小户型采用久综色浅杏霜全屋涂装，空间显亮而温润" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="chip">空间 · 小户型</span>
+            <h3>小户型 · 浅杏霜</h3>
+            <p>60 平方米以下户型建议全屋用一阶浅杏霜，局部以三阶赭金砂做柜门或踢脚线收边。久综色在这里的优势是暖而不闷，配合 3000K 暖光更显松弛。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="器物" data-title="陶艺器物 久综色栗壳焙 哑光釉">
+          <figure><img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=800&q=80" alt="手工陶器上釉后呈现久综色栗壳焙的沉稳釉色" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="chip">器物 · 釉面</span>
+            <h3>陶器釉色 · 栗壳焙</h3>
+            <p>在铁含量 6% 左右的陶土上施久综色栗壳焙哑光釉，烧成后会出现细微的铁斑与过渡，正是这套色卡最初被记录下来的样子。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="外墙" data-title="建筑外墙 久综色栗壳焙 耐候涂层">
+          <figure><img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=80" alt="使用久综色栗壳焙耐候涂层的建筑外立面，沉稳融入街景" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="chip">外墙 · 耐候</span>
+            <h3>建筑外墙 · 栗壳焙</h3>
+            <p>外墙建议把久综色提升一阶饱和、降低一阶明度，以抵消紫外照射与雨水冲刷带来的褪色。栗壳焙在南方潮湿气候下仍能保持稳定色相。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="织物" data-title="亚麻织物 久综色素陶米与烟熏木脂配色">
+          <figure><img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80" alt="久综色素陶米与烟熏木脂配色用于亚麻窗帘与沙发布面" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="chip">织物 · 家居</span>
+            <h3>织物配色 · 素陶米</h3>
+            <p>亚麻与棉麻混纺对棕色系的还原度最高。用二阶素陶米做窗帘、四阶烟熏木脂做沙发靠包，久综色在家居软装中承担的是稳定画面的角色。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="建筑外墙 空间" data-title="书店与展陈 久综色烟熏木脂与墨栗夜"><figure><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="书店陈列架采用久综色烟熏木脂与墨栗夜，营造安静的阅读氛围" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="chip">空间 · 陈列</span>
+            <h3>书店展陈 · 墨栗夜</h3>
+            <p>书架用四阶烟熏木脂，背景墙用七阶墨栗夜，形成同色系深浅对话。久综色在这里不是装饰色，而是载体色，它让书籍自身的色彩成为焦点。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="器物" data-title="金属与玻璃 久综色赭金砂电镀"><figure><img src="https://images.unsplash.com/photo-1513682121497-80211f36a7d3?auto=format&fit=crop&w=800&q=80" alt="金属灯具以久综色赭金砂电镀处理，在灯光下呈现细腻棕金光泽" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="chip">器物 · 金属</span>
+            <h3>金属灯具 · 赭金砂</h3>
+            <p>三阶赭金砂用于金属件电镀或拉丝，能在室内产生细腻的棕金反光。与久综色的木质墙面搭配时，金属件亮度更高，避免整体过于沉闷。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="空间 织物" data-title="卧室 久综色浅杏霜与丝绒雾面"><figure><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" alt="卧室墙面使用久综色浅杏霜，床品采用雾面棕色层次" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="chip">空间 · 卧室</span>
+            <h3>卧室 · 浅杏霜</h3>
+            <p>卧室宜取久综色系最浅两阶，配合雾面丝绒床品。夜间开一盏暖光小灯，墙面会呈现柔和的光晕过渡，是睡眠空间里最不打扰的底色。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="外墙 空间" data-title="咖啡店临街门头 久综色胡桃沉"><figure><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="临街咖啡店门头采用久综色胡桃沉木饰面，招牌清晰耐看" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="chip">外墙 · 门头</span>
+            <h3>咖啡店门头 · 胡桃沉</h3>
+            <p>临街门头需要耐看耐脏。五阶胡桃沉在阳光直射下偏暖，阴影里偏深，一天之中自然变化。久综色店招搭配浅色文字，识别度与质感兼顾。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的久综色方案，换个关键词试试，比如“哑光”“织物”“小户型”。</p>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">ABOUT JIUZONGSE</span>
+        <h2 id="story-title">久综色的来处：从一块旧木板开始</h2>
+        <p>2016 年，我们在南方一间旧作坊里拆下一批使用了三十年的木梁。雨水和油烟在木纹里沉积出深浅不一的棕色，那种颜色既不是新木，也不是做旧，而是一种被时间慢慢推出来的中间态。我们把它取名“久综色”，并开始系统地记录。</p>
+      </div>
+
+      <div class="story-grid">
+        <article class="story-main">
+          <h3>为什么是棕色，而不是别的颜色</h3>
+          <p>棕色在视觉上介于红与黄之间，是明度最低的一类色相。它不像纯黑那样把空间压死，也不像浅米那样容易发灰发脏，因此在住宅、器物与商业空间里都有极强的包容性。久综色想做的，是把这个被大量使用却被长期忽略的颜色区间，重新变成一套可以讨论、可以复现的标准。</p>
+          <p>我们花了三年时间收集了四百多块自然风化的木、土、陶与锈样本，最终筛出 132 枚可作为生产标准的色样，并按明度与冷暖排成七阶。每一阶都有对应的配方建议、最小遮盖层数与推荐基底，避免出现“看着好看、刷上翻车”的情况。</p>
+          <h3>久综色的显色原则</h3>
+          <p>第一，先定光再定色。同一枚久综色在 2700K 与 4000K 光源下会呈现出完全不同的气质，我们在方案中始终要求把照明方案放在色卡之前。第二，同一空间内的久综色不超过三阶，深浅跨度不超过三级，否则容易显得杂乱。第三，材质比颜色更重要——哑光乳胶漆、木饰面、微水泥、亚麻织物对久综色的还原差异极大，需要在打样阶段确认。</p>
+          <p>这套原则让我们在九年间完成了四千六百多个落地项目，从社区改造到独立书店，从陶艺工作室到精品民宿。久综色从不追求惊艳的第一眼，它更像一层耐心的底色，让住在里面的人慢慢发现细节。</p>
+
+          <div class="actions" aria-label="内容互动">
+            <button class="act" id="likeBtn" data-on="false" aria-pressed="false">♡ 有用 <span id="likeCount">1286</span></button>
+            <button class="act" id="favBtn" data-on="false" aria-pressed="false">☆ 收藏</button>
+            <button class="act" id="copyBtn">⧉ 复制本页链接</button>
+            <button class="act" id="shareBtn">↗ 分享给设计师</button>
+            <button class="act" id="authorBtn">◎ 关于编研团队</button>
+          </div>
+        </article>
+
+        <aside class="story-side" aria-label="延伸阅读">
+          <div class="mini">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=300&q=80" alt="久综色研究团队在工作室比对木料与色样" loading="lazy" width="300" height="240">
+            <div>
+              <h4>工作室日常：每周一次色样复核</h4>
+              <p>把上周收集的旧木样与新漆样并排放在同一光源下，记录色差数据并归档。</p>
+            </div>
+          </div>
+          <div class="mini">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=300&q=80" alt="久综色陶土样本在自然光下的深浅对照" loading="lazy" width="300" height="240">
+            <div>
+              <h4>样本库：四百块时间痕迹</h4>
+              <p>从拆旧木到窑口废片，所有样本都保留原始编号与采集地点，可追溯。</p>
+            </div>
+          </div>
+          <div class="mini">
+            <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=300&q=80" alt="使用久综色的住宅空间在傍晚呈现暖棕光感" loading="lazy" width="300" height="240">
+            <div>
+              <h4>合作项目：老城区的六户人家</h4>
+              <p>以久综色浅杏霜统一外立面基调，保留各户原有门窗色差异，形成街区层次。</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容洞察 -->
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">COLOR INSIGHT</span>
+        <h2 id="news-title">久综色色彩洞察：2026 年度观察</h2>
+        <p>我们整理了本年度来自住宅、商业与器物领域的反馈，发现关于久综色的讨论正从“好看”转向“耐用”与“稳定”。以下三条观察，来自实际项目的回访记录。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="久综色在住宅公共区域的应用，墙面与木质家具形成连贯色阶" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="chip">观察 · 住宅</span>
+            <h3>住宅：从背景色变成主角色</h3>
+            <p>过去久综色多被当作家具的附带色，如今越来越多业主直接把它铺满墙面，再用浅色织物做提亮。回访显示，这类空间在入住两年后的满意度更高，因为棕色系对灰尘与使用痕迹的容忍度明显优于浅色。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1416339306562-f3d12fefd36f?auto=format&fit=crop&w=800&q=80" alt="商业空间以久综色做整体基调配以暖色灯光" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="chip">观察 · 商业</span>
+            <h3>商业：暖棕降低空间“冷感”</h3>
+            <p>咖啡与烘焙业态偏好用久综色压低视觉噪音，让食物与器具成为主角。相较于纯白或灰调空间，久综色在傍晚的自然光衰减阶段仍保持温度，顾客停留时间平均延长约九分钟。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=800&q=80" alt="手作器物表面呈现久综色系的哑光质地与细微颗粒" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="chip">观察 · 器物</span>
+            <h3>器物：哑光成为默认选项</h3>
+            <p>在手工日用器物领域，久综色系的哑光表面正在取代高光釉成为主流选择。触感温和、不抢食物质感，也让长期使用后产生的细微划痕融入整体，而不显突兀。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap" style="max-width:860px">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">关于久综色的常见问题</h2>
+        <p>以下问题来自施工方、设计师与业主的真实咨询，我们按出现频率整理，点击标题展开或收起。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">久综色和常见的“奶咖色”有什么区别？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>奶咖色偏向高明度、低饱和，带明显的白调；久综色保留了棕色的主体结构，明度区间更宽，从浅杏棕一直到深栗棕，且更强调灰调与土调的平衡，因此在四季光线变化下更稳定，不易泛黄或发粉。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小户型使用久综色会不会显得压抑？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>关键在于选阶与分布。60 平方米以下的空间建议以浅杏霜、素陶米为主，深阶只出现在柜门、踢脚线或局部背景墙，占比控制在 15% 以内。同时保证照明色温在 3000K 左右，久综色会呈现柔和的暖调而非沉闷。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">久综色在不同材质上的色差如何控制？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>我们建议至少在最终材质上打样一次，并在现场光源下确认。乳胶漆、木饰面与微水泥的吸光率差异较大，同一色号在不同基底上明度可相差半阶。久综色色卡随身附有各材质的参考调整值，可据此微调。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">外墙使用久综色需要额外处理吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>需要。户外紫外照射会让棕色系逐步褪浅，因此外墙方案通常把久综色加深一阶、提高一阶饱和，并选用耐候型涂层。南方多雨地区建议增加一道面漆封闭层，以减缓雨水带来的色差沉积。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">久综色可以与哪些颜色搭配？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>与米白、雾灰、亚麻原色搭配最安全；想要更强的层次，可引入低饱和的墨绿或深蓝作为点缀色，比例控制在整体面积的 5% 以内。金属件建议选择哑光黄铜或拉丝铜色，与久综色的棕金调形成呼应。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何获取久综色实物色卡？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以在页面底部留下联系方式，我们的配色顾问会在三个工作日内联系确认寄送地址。目前纸质色卡按批次更新，每份包含 132 枚色样与材质对照卡，适合设计师与施工方长期使用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="contact-title">预约久综色配色顾问</h2>
+          <p>告诉我们你的空间类型、面积与朝向，我们会给出一套基于久综色色卡的初步配色建议，包括主色阶、点缀色比例与材质搭配方向。也可以留下需求关键词，例如“老房翻新”或“临街店铺”。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <div class="form-row">
+            <label for="subEmail" style="position:absolute;left:-9999px">邮箱</label>
+            <input id="subEmail" type="email" placeholder="你的邮箱，如 hello@example.com" required>
+            <button class="btn btn-primary" type="submit" style="background:#F4EDE4;color:#3E2A1F">提交需求</button>
+          </div>
+          <p class="msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark" aria-hidden="true">久</span><span>久综色</span></div>
+        <p style="font-size:.9rem;color:#B09A85">久综色是一个专注东方低饱和棕调的色彩品牌，我们把时间沉淀下来的颜色整理成色卡、配方与方案，供空间与器物长期使用。</p>
+      </div>
+      <div>
+        <h4>色卡</h4>
+        <ul>
+          <li><a href="#colors">七阶色卡体系</a></li>
+          <li><a href="#colors">色号与配方</a></li>
+          <li><a href="#apply">材质对照</a></li>
+          <li><a href="#colors">久综色样本库</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>应用</h4>
+        <ul>
+          <li><a href="#apply">住宅涂装</a></li>
+          <li><a href="#apply">商业空间</a></li>
+          <li><a href="#apply">外墙耐候</a></li>
+          <li><a href="#apply">器物与织物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#news">色彩洞察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系顾问</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久综色 · 保留所有权利</span>
+      <span>久综色色卡 · 久综色配色 · 久综色美学</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">久综色编研团队</h3>
+    <p id="modalBody">久综色编研团队由一名色彩研究员、两名材料工程师与一名手作陶艺师组成，长期跟踪棕色系在真实光线与真实使用中的表现。团队所有色样都来自可追溯的自然样本，并在每年年底做一次集中复核。如果你在项目中遇到久综色相关的配色疑问，欢迎通过页面底部的方式与我们联系。</p>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var navlinks = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){
+    var open = navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navlinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY + 120, idx = -1;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= y) idx = i; });
+    links.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+    document.getElementById('backTop').classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 色块复制色号 ---------- */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }).catch(function(){ fallbackCopy(text, okMsg); });
+    } else { fallbackCopy(text, okMsg); }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }catch(e){ showToast('复制失败，请手动选择'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.swatch').forEach(function(sw){
+    function act(){
+      copyText(sw.dataset.hex, '已复制 ' + sw.dataset.name + ' ' + sw.dataset.hex);
+    }
+    sw.addEventListener('click', act);
+    sw.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); act(); }
+    });
+  });
+
+  /* ---------- 方案筛选 + 搜索 ---------- */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#applyGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('siteSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cats = card.dataset.cat || '';
+      var text = (card.dataset.title || '') + ' ' + (card.textContent || '');
+      var catOk = activeFilter === 'all' || cats.indexOf(activeFilter) > -1;
+      var qOk = !q || text.toLowerCase().indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* ---------- 点赞 ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.dataset.on = liked ? 'true' : 'false';
+    likeCount.textContent = liked ? 1287 : 1286;
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已觉得有用 ' : '♡ 有用 ';
+    showToast(liked ? '感谢反馈，已记录' : '已取消点赞');
+  });
+
+  /* ---------- 收藏 ---------- */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.dataset.on = faved ? 'true' : 'false';
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已加入收藏，可在下次访问查看' : '已取消收藏');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    copyText(window.location.href, '本页链接已复制到剪贴板');
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'久综色 · 东方棕色系', text:'久综色色卡与应用方案', url: window.location.href})
+        .then(function(){ showToast('已唤起系统分享'); })
+        .catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('请截图分享，或使用浏览器菜单中的分享功能');
+    }
+  });
+
+  /* ---------- 作者弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    modalMask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 订阅表单反馈 ---------- */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 hello@example.com';
+      formMsg.style.color = '#F0A38C';
+      return;
+    }
+    formMsg.textContent = '已收到需求，久综色配色顾问将在三个工作日内联系你。';
+    formMsg.style.color = '#E7C79A';
+    subForm.reset();
+    showToast('提交成功，感谢预约');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+          </html>
